@@ -1,5 +1,5 @@
 PYTHON ?= python3
-ANALOGLIB ?= ../ics55_ecos_analoglib
+ANALOGLIB ?= ../ics55_analoglib
 -include local.mk
 PHYS_PYTHON ?= $(COMMUNITY)/.venv/bin/python
 IVERILOG ?= iverilog

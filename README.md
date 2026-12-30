@@ -41,7 +41,7 @@ Cload ref 0 1p
 
 ```sh
 git clone --recurse-submodules https://github.com/XHTimmo/A-IP.git
-cd A-IP/ics55_ecos_bgr
+cd A-IP/ics55_bgr
 make test
 ```
 

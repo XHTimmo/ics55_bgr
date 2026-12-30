@@ -12,7 +12,7 @@ NG = os.environ.get('NGSPICE', 'ngspice')
 
 
 def mom_adapter():
-    # Based on the numerical conditioning method in ics55_ecos_por/map_rc.py.
+    # Based on the numerical conditioning method in ics55_por/map_rc.py.
     text = (LIB.parent/'mom/mom.ckt').read_text()
     block = text[text.index('.subckt mom_3t'):text.index('.ends mom_3t')]
     def scale(match):
