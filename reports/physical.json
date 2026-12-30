@@ -1,0 +1,8 @@
+{
+  "drc_rules": 629,
+  "ant_rules": 28,
+  "lvs": "match",
+  "erc_nTap_to_ground": 9,
+  "netlist_sha256": "4d461631e9ca868602979aff527f6879b4ffa29652a8bac9a0b7b6d87fa580fe",
+  "gds_sha256": "b1f3b4b206ba1e2f8c5024cb809b7ed96bf2259f8f030d32b8694f77ad878361"
+}
